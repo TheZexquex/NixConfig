@@ -58,7 +58,7 @@
 
     # GPU
     wf-recorder
-    tenacity
+    audacity
     # ocenaudio
     pulseaudio
     alsa-utils
@@ -103,9 +103,9 @@
 
     # Editors and IDEs
     jetbrains.idea
-    jetbrains.rider
+    # jetbrains.clion -- CVE
+    # jetbrains.rider -- CVE
     jetbrains.webstorm
-    jetbrains.clion
     jetbrains.goland
     jetbrains.datagrip
     jetbrains.pycharm
@@ -151,7 +151,7 @@
     mousai
 
     # Minecraft
-    # modrinth-app
+    modrinth-app
     labymod-launcher
 
     # Devtools and Languages
