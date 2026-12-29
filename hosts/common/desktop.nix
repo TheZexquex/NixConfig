@@ -29,7 +29,8 @@
   xdg.mime = {
     enable = true;
     defaultApplications = {
-      "inode/directory" = ["nautilus.desktop"];
+      "inode/directory" = ["org.kde.dolphin.desktop"];
+      "text/html" = ["firefox.desktop"];
     };
   };
 }

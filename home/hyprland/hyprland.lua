@@ -7,6 +7,12 @@ hl.config({
 	},
 })
 
+hl.config({
+	render = {
+		cm_auto_hdr = 0,
+	},
+})
+
 -- Decoration
 hl.config({
 	decoration = {
